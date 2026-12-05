@@ -1,0 +1,2 @@
+dotnet run --project src/FactoryWatch.Api
+http://localhost:5123/swagger

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FactoryWatch.Api/FactoryWatch.Api.csproj" />
+    <Project Path="src/FactoryWatch.Application/FactoryWatch.Application.csproj" />
+    <Project Path="src/FactoryWatch.Domain/FactoryWatch.Domain.csproj" />
+    <Project Path="src/FactoryWatch.Infrastructure/FactoryWatch.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FactoryWatch.Tests/FactoryWatch.Tests.csproj" />
+  </Folder>
+</Solution>
